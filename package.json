@@ -1,0 +1,12 @@
+{
+  "name": "happy-new-year-gift",
+  "version": "1.0.0",
+  "description": "Chúc mừn nam mói",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
